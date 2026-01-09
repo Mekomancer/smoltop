@@ -6,7 +6,9 @@ export {
   using std::string;
   using std::string_view;
   using std::vector;
-
+  template <typename T = void, typename E = int>
+  using Result = std::expected<T, E>;
+  template <typename E = int> using Err = std::unexpected<E>;
   using namespace std::placeholders;
   using namespace std::literals;
   namespace std {

@@ -9,6 +9,13 @@
       "name": "default",
       "generator": "Ninja",
       "binaryDir": "${sourceDir}/build"
+    },
+    {
+      "name": "release",
+      "inherits": "default",
+      "cacheVariables": {
+	"CMAKE_BUILD_TYPE": "RelWithDebInfo"
+      }
     }
   ]
 }
