@@ -5,9 +5,9 @@ set(CMAKE_CXX_STANDARD 26)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY target)
-project(project_name
-  VERSION 0.0.0 # SemVer
-  DESCRIPTION "Lorem ipsum dolor sit amet"
+project(smoltop
+  VERSION 0.1.0 # SemVer
+  DESCRIPTION "A smol status bar"
   LANGUAGES CXX
 )
 
@@ -40,8 +40,9 @@ FetchContent_MakeAvailable(std)
 
 add_executable(${PROJECT_NAME}
   src/main.cpp
+  src/display.cxx
   src/cmdline.cxx
-  src/fb.cxx
+  src/scrape.cxx
 )
 
 target_sources(${PROJECT_NAME}
@@ -52,6 +53,8 @@ target_sources(${PROJECT_NAME}
   src/types.cppm
   src/cmdline.cppm
   src/display.cppm
+  src/error.cppm
+  src/scrape.cppm
 )
 
 add_custom_target(format 

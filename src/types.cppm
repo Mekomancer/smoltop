@@ -2,6 +2,7 @@ export module types;
 import std;
 export {
   using std::array;
+  using std::shared_ptr;
   using std::span;
   using std::string;
   using std::string_view;
