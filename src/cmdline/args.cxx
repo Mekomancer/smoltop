@@ -1,7 +1,7 @@
-module cmdline;
+module cmdline:args;
 
-void print_help();
-void print_version();
+void print_version() { std::print("{} {}\n", NAME, VERSION); };
+void print_help() { print_version(); }
 
 // Check for help and version options. also check argument syntax
 int quick_parse_args(int argc, char *argv[]) {
@@ -18,6 +18,3 @@ int quick_parse_args(int argc, char *argv[]) {
   return 0;
 }
 
-void print_help() { print_version(); }
-
-void print_version() { std::print("{} {}\n", NAME, VERSION); };
